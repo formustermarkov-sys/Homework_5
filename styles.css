@@ -1,0 +1,55 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  padding: 20px;
+  border: 2px;
+  width: 1440px;
+  height: 1588px; 
+  gap: 16px;
+  align-items: flex-start;
+  
+}
+
+.container products-list {
+  width: 300px;
+  height: 476px;
+
+  
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    margin: auto;
+}
+
+h3 {
+  font-size: 24px;
+  color: #121212; 
+  line-height: 32px; 
+  letter-spacing: 0;
+}
+
+.at-cafe {
+   font-size: 20px; 
+   color: #7F7F7F;
+   line-height: 28px;
+   letter-spacing: 3%;
+}
+
+.price {
+    font-size: 36px; 
+    color: #121212;
+    line-height: 40px;
+    letter-spacing: 0;
+    margin: 16;
+}
+
+h4 {
+  font-size: 20px;
+  color: #A27B5C;
+  line-height: 28px;
+  letter-spacing: 3%;
+}
